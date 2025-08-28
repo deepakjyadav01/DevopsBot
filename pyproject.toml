@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "devops"
+version = "0.1.0"
+description = "Devops based multi agent system"
+authors = ["Deepak Yadav"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+azure-devops = "^7.1.0b4"
+msrest = "^0.7.1"
+python-dotenv = "^1.1.1"
+requests = "^2.32.4"
+pandas = "^2.3.1"
+bs4 = "^0.0.2"
+langchain = "^0.3.27"
+langchain-community = "^0.3.27"
+langchain-ollama = "^0.3.6"
+streamlit = "^1.48.1"
+openai = "^1.99.9"
+langchain-openai = "^0.3.30"
+
+
+[tool.poetry.group.dev.dependencies]
+ipykernel = "^6.30.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
